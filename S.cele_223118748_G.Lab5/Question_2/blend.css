@@ -1,0 +1,12 @@
+#output {
+    position: relative;
+    width: 300px;
+    height: 150px;
+    border: 2px solid orange;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.letter {
+    position: absolute;
+}
